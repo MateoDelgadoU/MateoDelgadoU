@@ -5,7 +5,6 @@ Freelance software developer. I build web applications and APIs with TypeScript 
 ## Selected projects
 
 - [Devter](https://devter.space/) — Project notes and saved commands for developers.
-- [MatSa Software](https://www.matsasoftware.site/) — Our two-person custom software studio.
 - [Standard Model](https://standard-model.vercel.app/) — An interactive guide to elementary particles. [Source code](https://github.com/MateoDelgadoU/Standard-Model)
 - [Sosy 3D](https://sosy-3d.vercel.app/) — An interactive 3D solar system explorer with animated orbits.
 
